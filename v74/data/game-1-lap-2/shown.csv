@@ -1,0 +1,13 @@
+place,shown_fps,made_percent,uneven_ms,longest_1_percent_ms
+fast-road,69.88,49.9,4.93,16.67
+hill-road,67.39,50.0,4.02,25.00
+streets,68.03,50.1,4.23,16.67
+west-dusk,62.73,50.0,4.22,25.00
+hill,56.39,50.0,3.10,25.00
+lamps,62.52,50.0,2.62,25.00
+storm,55.62,50.0,3.69,25.00
+walk-high,76.85,49.9,5.81,25.00
+walk-day,70.12,50.1,4.93,16.67
+walk-night,77.87,50.0,6.97,25.00
+stand-easy,86.58,50.0,5.07,16.67
+stand-dusk,62.47,50.1,1.38,16.67

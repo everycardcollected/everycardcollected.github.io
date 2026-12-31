@@ -1,0 +1,377 @@
+{"t": 1798673898.76, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 78.22}, "cores": {"others": 0.8, "screen": 0.14}, "heat": 0, "mains": true}
+{"t": 1798673899.88, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 73.56}, "cores": {"others": 1.38, "screen": 0.14}, "heat": 0, "mains": true}
+{"t": 1798673901.01, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 69.43}, "cores": {"others": 1.71, "screen": 0.16, "game": 0.0}, "heat": 0, "mains": true}
+{"t": 1798673902.12, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 70.39}, "cores": {"others": 1.05, "screen": 0.13, "game": 0.4}, "heat": 0, "mains": true}
+{"t": 1798673903.24, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 70.74, "game": 0.0}, "cores": {"others": 0.32, "screen": 0.13, "game": 0.81}, "heat": 0, "mains": true}
+{"t": 1798673904.35, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 70.93, "game": 0.0}, "cores": {"others": 0.22, "screen": 0.13, "game": 0.57}, "heat": 0, "mains": true}
+{"t": 1798673905.47, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 77.95, "game": 0.0}, "cores": {"others": 0.21, "screen": 0.14, "game": 0.56}, "heat": 0, "mains": true}
+{"t": 1798673906.57, "s": 1.1, "gpu_ms": {"others": 0.0, "screen": 74.67, "game": 0.0}, "cores": {"others": 0.44, "screen": 0.13, "game": 0.61}, "heat": 0, "mains": true}
+{"t": 1798673907.67, "s": 1.1, "gpu_ms": {"others": 0.0, "screen": 69.13, "game": 0.0}, "cores": {"others": 0.17, "screen": 0.14, "game": 0.59}, "heat": 0, "mains": true}
+{"t": 1798673908.78, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 72.5, "game": 0.86}, "cores": {"others": 0.22, "screen": 0.14, "game": 0.73}, "heat": 0, "mains": true}
+{"t": 1798673909.87, "s": 1.1, "gpu_ms": {"others": 0.0, "screen": 374.16, "game": 12.2}, "cores": {"others": 0.43, "screen": 0.29, "game": 3.23}, "heat": 0, "mains": true}
+{"t": 1798673910.99, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 120.78, "game": 66.47}, "cores": {"others": 0.78, "screen": 0.17, "game": 6.84}, "heat": 0, "mains": true}
+{"t": 1798673912.1, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 114.84, "game": 60.59}, "cores": {"others": 0.5, "screen": 0.15, "game": 6.85}, "heat": 0, "mains": true}
+{"t": 1798673913.18, "s": 1.08, "gpu_ms": {"others": 0.0, "screen": 119.19, "game": 61.6}, "cores": {"others": 0.18, "screen": 0.17, "game": 0.6}, "heat": 0, "mains": true}
+{"t": 1798673914.29, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 130.29, "game": 118.91}, "cores": {"others": 0.26, "screen": 0.2, "game": 1.59}, "heat": 0, "mains": true}
+{"t": 1798673915.38, "s": 1.08, "gpu_ms": {"others": 0.0, "screen": 114.08, "game": 148.02}, "cores": {"others": 0.27, "screen": 0.17, "game": 2.42}, "heat": 0, "mains": true}
+{"t": 1798673916.48, "s": 1.1, "gpu_ms": {"others": 0.0, "screen": 117.8, "game": 156.69}, "cores": {"others": 0.25, "screen": 0.17, "game": 2.12}, "heat": 0, "mains": true}
+{"t": 1798673917.6, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 113.79, "game": 155.18}, "cores": {"others": 0.18, "screen": 0.16, "game": 1.05}, "heat": 0, "mains": true}
+{"t": 1798673918.69, "s": 1.1, "gpu_ms": {"others": 0.0, "screen": 116.31, "game": 150.6}, "cores": {"others": 0.27, "screen": 0.17, "game": 0.99}, "heat": 0, "mains": true}
+{"t": 1798673919.79, "s": 1.1, "gpu_ms": {"others": 0.0, "screen": 126.68, "game": 152.94}, "cores": {"others": 0.2, "screen": 0.18, "game": 1.02}, "heat": 0, "mains": true}
+{"t": 1798673920.9, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 113.45, "game": 151.28}, "cores": {"others": 0.23, "screen": 0.16, "game": 1.02}, "heat": 0, "mains": true}
+{"t": 1798673922.01, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 128.45, "game": 152.2}, "cores": {"others": 0.24, "screen": 0.18, "game": 1.04}, "heat": 0, "mains": true}
+{"t": 1798673923.11, "s": 1.1, "gpu_ms": {"others": 0.0, "screen": 128.69, "game": 152.08}, "cores": {"others": 0.24, "screen": 0.18, "game": 0.91}, "heat": 0, "mains": true}
+{"t": 1798673924.22, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 123.74, "game": 154.21}, "cores": {"others": 0.22, "screen": 0.17, "game": 1.01}, "heat": 0, "mains": true}
+{"t": 1798673925.32, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 123.76, "game": 152.48}, "cores": {"others": 0.3, "screen": 0.18, "game": 0.82}, "heat": 0, "mains": true}
+{"t": 1798673926.43, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 140.77, "game": 152.8}, "cores": {"others": 0.22, "screen": 0.21, "game": 0.7}, "heat": 0, "mains": true}
+{"t": 1798673927.54, "s": 1.1, "gpu_ms": {"others": 0.0, "screen": 138.33, "game": 153.37}, "cores": {"others": 0.27, "screen": 0.21, "game": 0.64}, "heat": 0, "mains": true}
+{"t": 1798673928.63, "s": 1.1, "gpu_ms": {"others": 0.0, "screen": 135.41, "game": 151.95}, "cores": {"others": 0.3, "screen": 0.2, "game": 0.63}, "heat": 0, "mains": true}
+{"t": 1798673929.75, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 136.54, "game": 106.85}, "cores": {"others": 0.22, "screen": 0.19, "game": 0.87}, "heat": 0, "mains": true}
+{"t": 1798673930.85, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 133.03, "game": 113.93}, "cores": {"others": 0.35, "screen": 0.23, "game": 4.02}, "heat": 0, "mains": true}
+{"t": 1798673931.97, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 131.66, "game": 104.34}, "cores": {"others": 0.42, "screen": 0.22, "game": 3.84}, "heat": 0, "mains": true}
+{"t": 1798673933.09, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 123.85, "game": 86.55}, "cores": {"others": 0.23, "screen": 0.21, "game": 1.51}, "heat": 0, "mains": true}
+{"t": 1798673934.2, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 123.08, "game": 89.16}, "cores": {"others": 0.3, "screen": 0.2, "game": 1.47}, "heat": 0, "mains": true}
+{"t": 1798673935.33, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 118.86, "game": 112.57}, "cores": {"others": 0.21, "screen": 0.17, "game": 5.31}, "heat": 0, "mains": true}
+{"t": 1798673936.49, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 120.41, "game": 129.56}, "cores": {"others": 0.28, "screen": 0.16, "game": 7.0}, "heat": 0, "mains": true}
+{"t": 1798673937.63, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 116.26, "game": 136.98}, "cores": {"others": 0.25, "screen": 0.17, "game": 7.95}, "heat": 0, "mains": true}
+{"t": 1798673938.79, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 118.58, "game": 131.07}, "cores": {"others": 0.27, "screen": 0.15, "game": 8.49}, "heat": 0, "mains": true}
+{"t": 1798673939.94, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 127.18, "game": 124.16}, "cores": {"others": 0.41, "screen": 0.16, "game": 7.75}, "heat": 0, "mains": true}
+{"t": 1798673941.07, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 102.59, "game": 185.65}, "cores": {"others": 0.27, "screen": 0.15, "game": 6.16}, "heat": 0, "mains": true}
+{"t": 1798673942.2, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 62.12, "game": 935.17}, "cores": {"others": 0.37, "screen": 0.25, "game": 9.03}, "heat": 0, "mains": true}
+{"t": 1798673943.33, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 64.98, "game": 935.09}, "cores": {"others": 0.35, "screen": 0.26, "game": 8.25}, "heat": 0, "mains": true}
+{"t": 1798673944.44, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 64.2, "game": 938.27}, "cores": {"others": 0.32, "screen": 0.26, "game": 8.19}, "heat": 0, "mains": true}
+{"t": 1798673945.59, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 69.09, "game": 932.29}, "cores": {"others": 0.31, "screen": 0.25, "game": 8.05}, "heat": 0, "mains": true}
+{"t": 1798673946.71, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 65.33, "game": 934.36}, "cores": {"others": 0.3, "screen": 0.28, "game": 8.6}, "heat": 0, "mains": true}
+{"t": 1798673947.582, "label": "timed", "up": 840046.863}
+{"t": 1798673947.582, "label": "warm.jump", "up": 840046.926}
+{"t": 1798673947.87, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 61.72, "game": 905.46}, "cores": {"others": 0.29, "screen": 0.26, "game": 8.5}, "heat": 0, "mains": true}
+{"t": 1798673949.0, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 53.52, "game": 732.99}, "cores": {"others": 1.1, "screen": 0.3, "game": 8.58}, "heat": 0, "mains": true}
+{"t": 1798673950.14, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 112.11, "game": 69.85}, "cores": {"others": 0.63, "screen": 0.18, "game": 6.82}, "heat": 0, "mains": true}
+{"t": 1798673951.27, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 90.29, "game": 460.55}, "cores": {"others": 0.27, "screen": 0.21, "game": 5.08}, "heat": 0, "mains": true}
+{"t": 1798673952.4, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 60.01, "game": 920.51}, "cores": {"others": 0.29, "screen": 0.34, "game": 6.73}, "heat": 0, "mains": true}
+{"t": 1798673953.53, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 62.66, "game": 935.23}, "cores": {"others": 0.32, "screen": 0.33, "game": 6.77}, "heat": 0, "mains": true}
+{"t": 1798673954.189, "label": "warm.jump-end", "up": 840053.523}
+{"t": 1798673954.499, "label": "warm.drive", "up": 840053.746}
+{"t": 1798673954.68, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 61.02, "game": 925.72}, "cores": {"others": 0.3, "screen": 0.32, "game": 6.84}, "heat": 0, "mains": true}
+{"t": 1798673955.82, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 74.6, "game": 913.86}, "cores": {"others": 0.29, "screen": 0.29, "game": 8.58}, "heat": 0, "mains": true}
+{"t": 1798673956.94, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 82.82, "game": 909.36}, "cores": {"others": 0.3, "screen": 0.31, "game": 6.67}, "heat": 0, "mains": true}
+{"t": 1798673958.05, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 72.29, "game": 923.7}, "cores": {"others": 0.4, "screen": 0.31, "game": 6.6}, "heat": 0, "mains": true}
+{"t": 1798673959.17, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 73.5, "game": 918.52}, "cores": {"others": 0.31, "screen": 0.31, "game": 6.72}, "heat": 0, "mains": true}
+{"t": 1798673959.51, "label": "warm.drive-end", "up": 840058.781}
+{"t": 1798673959.51, "label": "coast-road.jump", "up": 840058.839}
+{"t": 1798673960.3, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 69.46, "game": 918.5}, "cores": {"others": 0.37, "screen": 0.31, "game": 8.34}, "heat": 0, "mains": true}
+{"t": 1798673961.45, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 70.94, "game": 920.09}, "cores": {"others": 0.32, "screen": 0.31, "game": 7.58}, "heat": 0, "mains": true}
+{"t": 1798673962.59, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 75.94, "game": 921.29}, "cores": {"others": 0.31, "screen": 0.31, "game": 7.11}, "heat": 0, "mains": true}
+{"t": 1798673963.74, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 60.13, "game": 933.95}, "cores": {"others": 0.72, "screen": 0.31, "game": 7.44}, "heat": 0, "mains": true}
+{"t": 1798673964.89, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 71.13, "game": 928.83}, "cores": {"others": 0.3, "screen": 0.29, "game": 7.11}, "heat": 0, "mains": true}
+{"t": 1798673965.021, "label": "coast-road.jump-end", "up": 840064.336}
+{"t": 1798673965.329, "label": "coast-road.drive", "up": 840064.602}
+{"t": 1798673966.03, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 75.78, "game": 913.04}, "cores": {"others": 0.72, "screen": 0.32, "game": 7.74}, "heat": 0, "mains": true}
+{"t": 1798673967.17, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 75.08, "game": 918.74}, "cores": {"others": 0.91, "screen": 0.32, "game": 7.77}, "heat": 0, "mains": true}
+{"t": 1798673968.3, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 77.38, "game": 919.33}, "cores": {"others": 0.35, "screen": 0.31, "game": 7.75}, "heat": 0, "mains": true}
+{"t": 1798673969.45, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 72.47, "game": 926.21}, "cores": {"others": 0.31, "screen": 0.32, "game": 7.73}, "heat": 0, "mains": true}
+{"t": 1798673970.61, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 72.03, "game": 928.42}, "cores": {"others": 0.33, "screen": 0.29, "game": 8.43}, "heat": 0, "mains": true}
+{"t": 1798673971.74, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 75.81, "game": 922.25}, "cores": {"others": 0.28, "screen": 0.27, "game": 8.25}, "heat": 0, "mains": true}
+{"t": 1798673972.87, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 64.16, "game": 936.46}, "cores": {"others": 0.3, "screen": 0.28, "game": 8.69}, "heat": 0, "mains": true}
+{"t": 1798673974.01, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 65.36, "game": 932.24}, "cores": {"others": 0.26, "screen": 0.3, "game": 8.35}, "heat": 0, "mains": true}
+{"t": 1798673975.2, "s": 1.18, "gpu_ms": {"others": 0.0, "screen": 63.5, "game": 930.31}, "cores": {"others": 0.31, "screen": 0.29, "game": 9.22}, "heat": 0, "mains": true}
+{"t": 1798673976.33, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 60.42, "game": 937.32}, "cores": {"others": 0.35, "screen": 0.29, "game": 9.57}, "heat": 0, "mains": true}
+{"t": 1798673977.408, "label": "coast-road.drive-end", "up": 840076.648}
+{"t": 1798673977.408, "label": "fast-road.jump", "up": 840076.71}
+{"t": 1798673977.46, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 66.09, "game": 937.21}, "cores": {"others": 0.3, "screen": 0.3, "game": 9.9}, "heat": 0, "mains": true}
+{"t": 1798673978.66, "s": 1.19, "gpu_ms": {"others": 0.0, "screen": 54.61, "game": 851.99}, "cores": {"others": 0.28, "screen": 0.31, "game": 8.94}, "heat": 0, "mains": true}
+{"t": 1798673979.8, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 60.81, "game": 944.04}, "cores": {"others": 0.4, "screen": 0.32, "game": 8.28}, "heat": 0, "mains": true}
+{"t": 1798673980.92, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 61.92, "game": 934.79}, "cores": {"others": 0.3, "screen": 0.31, "game": 7.25}, "heat": 0, "mains": true}
+{"t": 1798673982.04, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 74.87, "game": 921.84}, "cores": {"others": 0.84, "screen": 0.37, "game": 7.35}, "heat": 0, "mains": true}
+{"t": 1798673983.17, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 59.84, "game": 941.46}, "cores": {"others": 0.32, "screen": 0.31, "game": 7.2}, "heat": 0, "mains": true}
+{"t": 1798673983.722, "label": "fast-road.jump-end", "up": 840083.017}
+{"t": 1798673984.051, "label": "fast-road.drive", "up": 840083.329}
+{"t": 1798673984.33, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 59.27, "game": 939.14}, "cores": {"others": 0.33, "screen": 0.31, "game": 7.65}, "heat": 0, "mains": true}
+{"t": 1798673985.47, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 61.31, "game": 934.25}, "cores": {"others": 0.39, "screen": 0.31, "game": 7.82}, "heat": 0, "mains": true}
+{"t": 1798673986.63, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 54.61, "game": 942.89}, "cores": {"others": 0.29, "screen": 0.29, "game": 8.15}, "heat": 0, "mains": true}
+{"t": 1798673987.79, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 58.85, "game": 946.47}, "cores": {"others": 0.38, "screen": 0.3, "game": 8.25}, "heat": 0, "mains": true}
+{"t": 1798673988.94, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 60.66, "game": 938.26}, "cores": {"others": 0.39, "screen": 0.3, "game": 8.83}, "heat": 0, "mains": true}
+{"t": 1798673990.1, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 59.58, "game": 938.96}, "cores": {"others": 0.48, "screen": 0.29, "game": 8.3}, "heat": 0, "mains": true}
+{"t": 1798673991.25, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 61.24, "game": 940.92}, "cores": {"others": 0.4, "screen": 0.31, "game": 8.04}, "heat": 0, "mains": true}
+{"t": 1798673992.38, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 58.36, "game": 934.37}, "cores": {"others": 0.34, "screen": 0.28, "game": 8.83}, "heat": 0, "mains": true}
+{"t": 1798673993.52, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 61.82, "game": 943.86}, "cores": {"others": 0.33, "screen": 0.29, "game": 8.43}, "heat": 0, "mains": true}
+{"t": 1798673994.65, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 59.4, "game": 938.32}, "cores": {"others": 0.35, "screen": 0.27, "game": 9.46}, "heat": 0, "mains": true}
+{"t": 1798673995.79, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 57.73, "game": 941.39}, "cores": {"others": 0.31, "screen": 0.26, "game": 8.98}, "heat": 0, "mains": true}
+{"t": 1798673996.155, "label": "fast-road.drive-end", "up": 840095.46}
+{"t": 1798673996.264, "label": "hill-road.jump", "up": 840095.566}
+{"t": 1798673996.97, "s": 1.18, "gpu_ms": {"others": 0.0, "screen": 72.56, "game": 827.86}, "cores": {"others": 1.77, "screen": 0.38, "game": 8.68}, "heat": 0, "mains": true}
+{"t": 1798673998.13, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 59.34, "game": 890.86}, "cores": {"others": 0.36, "screen": 0.28, "game": 10.58}, "heat": 0, "mains": true}
+{"t": 1798673999.28, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 58.44, "game": 944.33}, "cores": {"others": 0.3, "screen": 0.31, "game": 7.5}, "heat": 0, "mains": true}
+{"t": 1798674000.42, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 61.52, "game": 937.79}, "cores": {"others": 0.33, "screen": 0.31, "game": 7.24}, "heat": 0, "mains": true}
+{"t": 1798674001.56, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 60.37, "game": 940.46}, "cores": {"others": 0.28, "screen": 0.31, "game": 7.34}, "heat": 0, "mains": true}
+{"t": 1798674002.69, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 55.18, "game": 940.81}, "cores": {"others": 0.27, "screen": 0.3, "game": 7.23}, "heat": 0, "mains": true}
+{"t": 1798674002.816, "label": "hill-road.jump-end", "up": 840101.997}
+{"t": 1798674003.032, "label": "hill-road.drive", "up": 840102.3}
+{"t": 1798674003.84, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 58.11, "game": 942.96}, "cores": {"others": 0.33, "screen": 0.29, "game": 8.2}, "heat": 0, "mains": true}
+{"t": 1798674004.99, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 60.98, "game": 941.35}, "cores": {"others": 0.24, "screen": 0.28, "game": 8.85}, "heat": 0, "mains": true}
+{"t": 1798674006.13, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 67.71, "game": 927.52}, "cores": {"others": 0.63, "screen": 0.29, "game": 8.78}, "heat": 0, "mains": true}
+{"t": 1798674007.25, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 64.01, "game": 938.04}, "cores": {"others": 0.63, "screen": 0.29, "game": 8.59}, "heat": 0, "mains": true}
+{"t": 1798674008.4, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 63.94, "game": 928.23}, "cores": {"others": 0.37, "screen": 0.3, "game": 8.46}, "heat": 0, "mains": true}
+{"t": 1798674009.54, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 62.06, "game": 931.17}, "cores": {"others": 0.32, "screen": 0.31, "game": 8.04}, "heat": 0, "mains": true}
+{"t": 1798674010.69, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 67.8, "game": 923.6}, "cores": {"others": 0.3, "screen": 0.31, "game": 7.59}, "heat": 0, "mains": true}
+{"t": 1798674011.82, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 60.26, "game": 949.0}, "cores": {"others": 0.29, "screen": 0.31, "game": 7.55}, "heat": 0, "mains": true}
+{"t": 1798674012.98, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 63.32, "game": 929.53}, "cores": {"others": 0.38, "screen": 0.31, "game": 7.09}, "heat": 0, "mains": true}
+{"t": 1798674014.1, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 61.16, "game": 941.23}, "cores": {"others": 0.25, "screen": 0.3, "game": 6.98}, "heat": 0, "mains": true}
+{"t": 1798674015.061, "label": "hill-road.drive-end", "up": 840114.348}
+{"t": 1798674015.061, "label": "morning-road.jump", "up": 840114.403}
+{"t": 1798674015.22, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 64.33, "game": 928.48}, "cores": {"others": 0.29, "screen": 0.3, "game": 6.95}, "heat": 0, "mains": true}
+{"t": 1798674016.39, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 55.87, "game": 864.86}, "cores": {"others": 0.3, "screen": 0.32, "game": 9.05}, "heat": 0, "mains": true}
+{"t": 1798674017.52, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 59.79, "game": 933.37}, "cores": {"others": 0.32, "screen": 0.31, "game": 9.16}, "heat": 0, "mains": true}
+{"t": 1798674018.64, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 56.65, "game": 941.2}, "cores": {"others": 0.34, "screen": 0.29, "game": 7.42}, "heat": 0, "mains": true}
+{"t": 1798674019.79, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 57.97, "game": 939.91}, "cores": {"others": 0.3, "screen": 0.3, "game": 7.08}, "heat": 0, "mains": true}
+{"t": 1798674020.94, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 60.73, "game": 936.3}, "cores": {"others": 0.28, "screen": 0.31, "game": 7.29}, "heat": 0, "mains": true}
+{"t": 1798674021.171, "label": "morning-road.jump-end", "up": 840120.464}
+{"t": 1798674021.487, "label": "morning-road.drive", "up": 840120.764}
+{"t": 1798674022.09, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 57.94, "game": 941.08}, "cores": {"others": 0.3, "screen": 0.3, "game": 7.67}, "heat": 0, "mains": true}
+{"t": 1798674023.24, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 57.01, "game": 942.14}, "cores": {"others": 0.31, "screen": 0.29, "game": 7.57}, "heat": 0, "mains": true}
+{"t": 1798674024.36, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 57.74, "game": 939.39}, "cores": {"others": 0.34, "screen": 0.29, "game": 7.6}, "heat": 0, "mains": true}
+{"t": 1798674025.5, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 60.82, "game": 939.48}, "cores": {"others": 0.32, "screen": 0.3, "game": 7.8}, "heat": 0, "mains": true}
+{"t": 1798674026.64, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 58.32, "game": 941.36}, "cores": {"others": 0.26, "screen": 0.28, "game": 7.75}, "heat": 0, "mains": true}
+{"t": 1798674027.76, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 60.57, "game": 940.26}, "cores": {"others": 0.32, "screen": 0.28, "game": 7.81}, "heat": 0, "mains": true}
+{"t": 1798674028.91, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 60.04, "game": 939.15}, "cores": {"others": 0.27, "screen": 0.29, "game": 7.66}, "heat": 0, "mains": true}
+{"t": 1798674030.07, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 52.32, "game": 947.12}, "cores": {"others": 0.34, "screen": 0.23, "game": 8.7}, "heat": 0, "mains": true}
+{"t": 1798674031.2, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 55.89, "game": 941.99}, "cores": {"others": 0.36, "screen": 0.26, "game": 8.02}, "heat": 0, "mains": true}
+{"t": 1798674032.34, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 59.93, "game": 942.83}, "cores": {"others": 0.29, "screen": 0.29, "game": 8.05}, "heat": 0, "mains": true}
+{"t": 1798674033.45, "s": 1.1, "gpu_ms": {"others": 0.0, "screen": 61.07, "game": 936.15}, "cores": {"others": 0.25, "screen": 0.29, "game": 8.29}, "heat": 0, "mains": true}
+{"t": 1798674033.57, "label": "morning-road.drive-end", "up": 840132.859}
+{"t": 1798674033.672, "label": "streets.jump", "up": 840132.923}
+{"t": 1798674034.66, "s": 1.21, "gpu_ms": {"others": 0.0, "screen": 58.33, "game": 782.84}, "cores": {"others": 0.27, "screen": 0.28, "game": 7.57}, "heat": 0, "mains": true}
+{"t": 1798674035.84, "s": 1.19, "gpu_ms": {"others": 0.0, "screen": 51.44, "game": 883.4}, "cores": {"others": 0.33, "screen": 0.28, "game": 10.4}, "heat": 0, "mains": true}
+{"t": 1798674037.0, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 54.66, "game": 940.46}, "cores": {"others": 0.3, "screen": 0.28, "game": 9.07}, "heat": 0, "mains": true}
+{"t": 1798674038.12, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 57.46, "game": 941.09}, "cores": {"others": 0.26, "screen": 0.29, "game": 8.04}, "heat": 0, "mains": true}
+{"t": 1798674039.28, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 60.75, "game": 937.71}, "cores": {"others": 0.3, "screen": 0.29, "game": 7.95}, "heat": 0, "mains": true}
+{"t": 1798674040.248, "label": "streets.jump-end", "up": 840139.504}
+{"t": 1798674040.41, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 60.67, "game": 936.97}, "cores": {"others": 0.43, "screen": 0.3, "game": 8.29}, "heat": 0, "mains": true}
+{"t": 1798674040.54, "label": "streets.drive", "up": 840139.811}
+{"t": 1798674041.59, "s": 1.18, "gpu_ms": {"others": 0.0, "screen": 54.85, "game": 927.73}, "cores": {"others": 0.42, "screen": 0.26, "game": 9.71}, "heat": 0, "mains": true}
+{"t": 1798674042.73, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 59.38, "game": 936.16}, "cores": {"others": 0.32, "screen": 0.28, "game": 10.26}, "heat": 0, "mains": true}
+{"t": 1798674043.88, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 59.55, "game": 941.87}, "cores": {"others": 0.32, "screen": 0.3, "game": 9.49}, "heat": 0, "mains": true}
+{"t": 1798674045.02, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 58.96, "game": 942.13}, "cores": {"others": 0.31, "screen": 0.3, "game": 9.99}, "heat": 0, "mains": true}
+{"t": 1798674046.2, "s": 1.18, "gpu_ms": {"others": 0.0, "screen": 53.95, "game": 938.76}, "cores": {"others": 0.41, "screen": 0.25, "game": 9.92}, "heat": 0, "mains": true}
+{"t": 1798674047.29, "s": 1.09, "gpu_ms": {"others": 0.0, "screen": 53.38, "game": 944.54}, "cores": {"others": 0.28, "screen": 0.26, "game": 9.65}, "heat": 0, "mains": true}
+{"t": 1798674048.42, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 50.31, "game": 944.31}, "cores": {"others": 0.4, "screen": 0.26, "game": 10.3}, "heat": 0, "mains": true}
+{"t": 1798674049.58, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 58.09, "game": 943.67}, "cores": {"others": 0.3, "screen": 0.24, "game": 9.09}, "heat": 0, "mains": true}
+{"t": 1798674050.74, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 57.92, "game": 938.11}, "cores": {"others": 0.28, "screen": 0.28, "game": 9.4}, "heat": 0, "mains": true}
+{"t": 1798674051.9, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 61.15, "game": 935.82}, "cores": {"others": 0.33, "screen": 0.33, "game": 9.85}, "heat": 0, "mains": true}
+{"t": 1798674052.554, "label": "streets.drive-end", "up": 840151.854}
+{"t": 1798674052.656, "label": "west-dusk.jump", "up": 840151.918}
+{"t": 1798674053.05, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 64.35, "game": 878.71}, "cores": {"others": 0.23, "screen": 0.27, "game": 8.78}, "heat": 0, "mains": true}
+{"t": 1798674054.22, "s": 1.18, "gpu_ms": {"others": 0.0, "screen": 52.85, "game": 850.06}, "cores": {"others": 0.31, "screen": 0.29, "game": 9.64}, "heat": 0, "mains": true}
+{"t": 1798674055.37, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 54.26, "game": 927.47}, "cores": {"others": 0.3, "screen": 0.28, "game": 9.22}, "heat": 0, "mains": true}
+{"t": 1798674056.54, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 58.41, "game": 936.05}, "cores": {"others": 0.31, "screen": 0.28, "game": 7.68}, "heat": 0, "mains": true}
+{"t": 1798674057.67, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 52.37, "game": 951.48}, "cores": {"others": 0.27, "screen": 0.28, "game": 7.49}, "heat": 0, "mains": true}
+{"t": 1798674058.83, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 54.21, "game": 942.82}, "cores": {"others": 0.28, "screen": 0.27, "game": 7.32}, "heat": 0, "mains": true}
+{"t": 1798674059.492, "label": "west-dusk.jump-end", "up": 840158.787}
+{"t": 1798674059.807, "label": "west-dusk.drive", "up": 840159.115}
+{"t": 1798674059.99, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 52.49, "game": 943.83}, "cores": {"others": 0.28, "screen": 0.28, "game": 7.52}, "heat": 0, "mains": true}
+{"t": 1798674061.14, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 50.49, "game": 953.21}, "cores": {"others": 0.34, "screen": 0.26, "game": 9.75}, "heat": 0, "mains": true}
+{"t": 1798674062.3, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 46.48, "game": 953.36}, "cores": {"others": 0.29, "screen": 0.24, "game": 8.63}, "heat": 0, "mains": true}
+{"t": 1798674063.43, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 54.26, "game": 945.64}, "cores": {"others": 0.27, "screen": 0.26, "game": 8.45}, "heat": 0, "mains": true}
+{"t": 1798674064.57, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 51.92, "game": 947.28}, "cores": {"others": 0.32, "screen": 0.26, "game": 8.69}, "heat": 0, "mains": true}
+{"t": 1798674065.73, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 54.48, "game": 940.34}, "cores": {"others": 0.31, "screen": 0.28, "game": 9.36}, "heat": 0, "mains": true}
+{"t": 1798674066.87, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 57.2, "game": 944.55}, "cores": {"others": 0.32, "screen": 0.27, "game": 9.51}, "heat": 0, "mains": true}
+{"t": 1798674068.03, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 48.23, "game": 948.44}, "cores": {"others": 0.27, "screen": 0.23, "game": 9.77}, "heat": 0, "mains": true}
+{"t": 1798674069.22, "s": 1.19, "gpu_ms": {"others": 0.0, "screen": 48.01, "game": 949.94}, "cores": {"others": 0.39, "screen": 0.24, "game": 10.41}, "heat": 0, "mains": true}
+{"t": 1798674070.4, "s": 1.18, "gpu_ms": {"others": 0.0, "screen": 48.03, "game": 948.59}, "cores": {"others": 0.33, "screen": 0.23, "game": 10.48}, "heat": 0, "mains": true}
+{"t": 1798674071.56, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 51.97, "game": 944.42}, "cores": {"others": 0.27, "screen": 0.25, "game": 10.78}, "heat": 0, "mains": true}
+{"t": 1798674071.903, "label": "west-dusk.drive-end", "up": 840171.177}
+{"t": 1798674072.004, "label": "hill.jump", "up": 840171.259}
+{"t": 1798674072.7, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 58.71, "game": 851.59}, "cores": {"others": 0.28, "screen": 0.3, "game": 9.01}, "heat": 0, "mains": true}
+{"t": 1798674073.87, "s": 1.17, "gpu_ms": {"others": 0.0, "screen": 59.15, "game": 918.94}, "cores": {"others": 0.39, "screen": 0.28, "game": 10.03}, "heat": 0, "mains": true}
+{"t": 1798674075.0, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 68.79, "game": 932.44}, "cores": {"others": 0.24, "screen": 0.29, "game": 7.32}, "heat": 0, "mains": true}
+{"t": 1798674076.13, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 65.79, "game": 934.42}, "cores": {"others": 0.31, "screen": 0.3, "game": 6.74}, "heat": 0, "mains": true}
+{"t": 1798674077.26, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 73.59, "game": 921.58}, "cores": {"others": 0.27, "screen": 0.29, "game": 6.85}, "heat": 0, "mains": true}
+{"t": 1798674078.38, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 71.93, "game": 930.17}, "cores": {"others": 0.36, "screen": 0.29, "game": 6.84}, "heat": 0, "mains": true}
+{"t": 1798674078.821, "label": "hill.jump-end", "up": 840178.087}
+{"t": 1798674079.145, "label": "hill.drive", "up": 840178.402}
+{"t": 1798674079.52, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 68.54, "game": 930.96}, "cores": {"others": 0.31, "screen": 0.27, "game": 7.02}, "heat": 0, "mains": true}
+{"t": 1798674080.63, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 66.45, "game": 934.08}, "cores": {"others": 0.22, "screen": 0.28, "game": 7.13}, "heat": 0, "mains": true}
+{"t": 1798674081.77, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 64.44, "game": 931.43}, "cores": {"others": 0.28, "screen": 0.28, "game": 7.42}, "heat": 0, "mains": true}
+{"t": 1798674082.9, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 66.66, "game": 935.74}, "cores": {"others": 0.24, "screen": 0.29, "game": 7.53}, "heat": 0, "mains": true}
+{"t": 1798674084.03, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 70.87, "game": 927.12}, "cores": {"others": 0.3, "screen": 0.24, "game": 7.87}, "heat": 0, "mains": true}
+{"t": 1798674085.15, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 60.48, "game": 944.74}, "cores": {"others": 0.27, "screen": 0.22, "game": 8.08}, "heat": 0, "mains": true}
+{"t": 1798674086.29, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 63.94, "game": 936.55}, "cores": {"others": 0.32, "screen": 0.24, "game": 8.32}, "heat": 0, "mains": true}
+{"t": 1798674087.44, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 59.71, "game": 938.14}, "cores": {"others": 0.26, "screen": 0.23, "game": 8.51}, "heat": 0, "mains": true}
+{"t": 1798674088.6, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 66.86, "game": 934.33}, "cores": {"others": 0.39, "screen": 0.24, "game": 8.61}, "heat": 0, "mains": true}
+{"t": 1798674089.73, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 63.91, "game": 936.85}, "cores": {"others": 0.27, "screen": 0.28, "game": 9.59}, "heat": 0, "mains": true}
+{"t": 1798674090.87, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 54.85, "game": 939.72}, "cores": {"others": 0.31, "screen": 0.25, "game": 9.36}, "heat": 0, "mains": true}
+{"t": 1798674091.101, "label": "hill.drive-end", "up": 840190.433}
+{"t": 1798674091.206, "label": "lamps.jump", "up": 840190.492}
+{"t": 1798674092.02, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 58.2, "game": 794.94}, "cores": {"others": 0.42, "screen": 0.3, "game": 9.15}, "heat": 0, "mains": true}
+{"t": 1798674093.2, "s": 1.17, "gpu_ms": {"others": 0.0, "screen": 47.41, "game": 911.59}, "cores": {"others": 0.27, "screen": 0.25, "game": 9.81}, "heat": 0, "mains": true}
+{"t": 1798674094.35, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 52.33, "game": 928.74}, "cores": {"others": 0.29, "screen": 0.26, "game": 9.29}, "heat": 0, "mains": true}
+{"t": 1798674095.5, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 56.25, "game": 941.71}, "cores": {"others": 0.23, "screen": 0.26, "game": 7.68}, "heat": 0, "mains": true}
+{"t": 1798674096.63, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 55.45, "game": 948.46}, "cores": {"others": 0.34, "screen": 0.27, "game": 7.67}, "heat": 0, "mains": true}
+{"t": 1798674097.75, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 56.33, "game": 942.13}, "cores": {"others": 0.32, "screen": 0.27, "game": 7.54}, "heat": 0, "mains": true}
+{"t": 1798674098.404, "label": "lamps.jump-end", "up": 840197.748}
+{"t": 1798674098.82, "label": "lamps.drive", "up": 840198.102}
+{"t": 1798674098.88, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 56.4, "game": 945.19}, "cores": {"others": 0.28, "screen": 0.25, "game": 7.45}, "heat": 0, "mains": true}
+{"t": 1798674100.0, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 49.59, "game": 946.45}, "cores": {"others": 0.28, "screen": 0.22, "game": 8.74}, "heat": 0, "mains": true}
+{"t": 1798674101.15, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 48.59, "game": 943.76}, "cores": {"others": 0.29, "screen": 0.25, "game": 7.93}, "heat": 0, "mains": true}
+{"t": 1798674102.31, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 48.94, "game": 951.03}, "cores": {"others": 0.24, "screen": 0.23, "game": 8.15}, "heat": 0, "mains": true}
+{"t": 1798674103.47, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 48.74, "game": 946.42}, "cores": {"others": 0.34, "screen": 0.23, "game": 8.19}, "heat": 0, "mains": true}
+{"t": 1798674104.64, "s": 1.17, "gpu_ms": {"others": 0.0, "screen": 51.08, "game": 948.16}, "cores": {"others": 0.25, "screen": 0.23, "game": 8.09}, "heat": 0, "mains": true}
+{"t": 1798674105.78, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 48.64, "game": 946.83}, "cores": {"others": 0.27, "screen": 0.24, "game": 8.92}, "heat": 0, "mains": true}
+{"t": 1798674106.92, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 52.59, "game": 947.04}, "cores": {"others": 0.34, "screen": 0.25, "game": 8.2}, "heat": 0, "mains": true}
+{"t": 1798674108.07, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 52.38, "game": 941.86}, "cores": {"others": 0.38, "screen": 0.24, "game": 8.85}, "heat": 0, "mains": true}
+{"t": 1798674109.24, "s": 1.17, "gpu_ms": {"others": 0.0, "screen": 47.53, "game": 949.8}, "cores": {"others": 0.28, "screen": 0.24, "game": 8.84}, "heat": 0, "mains": true}
+{"t": 1798674110.4, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 50.14, "game": 948.03}, "cores": {"others": 0.26, "screen": 0.23, "game": 9.21}, "heat": 0, "mains": true}
+{"t": 1798674110.849, "label": "lamps.drive-end", "up": 840210.147}
+{"t": 1798674110.959, "label": "downtown.jump", "up": 840210.214}
+{"t": 1798674111.58, "s": 1.18, "gpu_ms": {"others": 0.0, "screen": 54.36, "game": 870.85}, "cores": {"others": 0.29, "screen": 0.25, "game": 9.31}, "heat": 0, "mains": true}
+{"t": 1798674112.75, "s": 1.17, "gpu_ms": {"others": 0.0, "screen": 58.96, "game": 887.09}, "cores": {"others": 0.34, "screen": 0.33, "game": 11.47}, "heat": 0, "mains": true}
+{"t": 1798674113.95, "s": 1.2, "gpu_ms": {"others": 0.0, "screen": 49.84, "game": 832.64}, "cores": {"others": 0.34, "screen": 0.28, "game": 11.99}, "heat": 0, "mains": true}
+{"t": 1798674115.04, "s": 1.09, "gpu_ms": {"others": 0.0, "screen": 49.39, "game": 945.53}, "cores": {"others": 0.28, "screen": 0.27, "game": 11.26}, "heat": 0, "mains": true}
+{"t": 1798674116.22, "s": 1.18, "gpu_ms": {"others": 0.0, "screen": 54.05, "game": 943.95}, "cores": {"others": 0.33, "screen": 0.3, "game": 10.98}, "heat": 0, "mains": true}
+{"t": 1798674117.199, "label": "downtown.jump-end", "up": 840216.52}
+{"t": 1798674117.38, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 54.96, "game": 939.75}, "cores": {"others": 0.3, "screen": 0.29, "game": 10.44}, "heat": 0, "mains": true}
+{"t": 1798674117.509, "label": "downtown.drive", "up": 840216.834}
+{"t": 1798674118.58, "s": 1.2, "gpu_ms": {"others": 0.0, "screen": 50.85, "game": 917.87}, "cores": {"others": 0.28, "screen": 0.27, "game": 11.7}, "heat": 0, "mains": true}
+{"t": 1798674119.82, "s": 1.24, "gpu_ms": {"others": 0.0, "screen": 53.67, "game": 941.8}, "cores": {"others": 0.34, "screen": 0.3, "game": 12.32}, "heat": 0, "mains": true}
+{"t": 1798674120.93, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 52.12, "game": 944.16}, "cores": {"others": 0.4, "screen": 0.3, "game": 12.94}, "heat": 0, "mains": true}
+{"t": 1798674122.15, "s": 1.22, "gpu_ms": {"others": 0.0, "screen": 51.54, "game": 935.73}, "cores": {"others": 0.46, "screen": 0.28, "game": 12.27}, "heat": 0, "mains": true}
+{"t": 1798674123.32, "s": 1.17, "gpu_ms": {"others": 0.0, "screen": 50.58, "game": 941.38}, "cores": {"others": 0.32, "screen": 0.27, "game": 12.96}, "heat": 0, "mains": true}
+{"t": 1798674124.52, "s": 1.19, "gpu_ms": {"others": 0.0, "screen": 53.86, "game": 946.13}, "cores": {"others": 0.28, "screen": 0.29, "game": 12.86}, "heat": 0, "mains": true}
+{"t": 1798674125.71, "s": 1.19, "gpu_ms": {"others": 0.0, "screen": 54.82, "game": 940.72}, "cores": {"others": 0.35, "screen": 0.29, "game": 12.62}, "heat": 0, "mains": true}
+{"t": 1798674126.9, "s": 1.19, "gpu_ms": {"others": 0.0, "screen": 52.12, "game": 944.09}, "cores": {"others": 0.45, "screen": 0.27, "game": 12.2}, "heat": 0, "mains": true}
+{"t": 1798674128.07, "s": 1.17, "gpu_ms": {"others": 0.0, "screen": 51.05, "game": 947.63}, "cores": {"others": 0.28, "screen": 0.29, "game": 12.37}, "heat": 0, "mains": true}
+{"t": 1798674129.24, "s": 1.17, "gpu_ms": {"others": 0.0, "screen": 49.15, "game": 945.61}, "cores": {"others": 0.3, "screen": 0.27, "game": 12.18}, "heat": 0, "mains": true}
+{"t": 1798674129.601, "label": "downtown.drive-end", "up": 840228.867}
+{"t": 1798674129.601, "label": "storm.jump", "up": 840228.935}
+{"t": 1798674130.48, "s": 1.23, "gpu_ms": {"others": 0.0, "screen": 59.13, "game": 903.19}, "cores": {"others": 0.38, "screen": 0.26, "game": 11.65}, "heat": 0, "mains": true}
+{"t": 1798674131.57, "s": 1.09, "gpu_ms": {"others": 0.0, "screen": 50.36, "game": 896.6}, "cores": {"others": 0.31, "screen": 0.28, "game": 12.22}, "heat": 0, "mains": true}
+{"t": 1798674132.72, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 51.74, "game": 944.99}, "cores": {"others": 0.29, "screen": 0.26, "game": 9.74}, "heat": 0, "mains": true}
+{"t": 1798674133.89, "s": 1.17, "gpu_ms": {"others": 0.0, "screen": 54.47, "game": 950.58}, "cores": {"others": 0.35, "screen": 0.26, "game": 9.41}, "heat": 0, "mains": true}
+{"t": 1798674135.05, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 55.2, "game": 942.24}, "cores": {"others": 0.25, "screen": 0.28, "game": 9.31}, "heat": 0, "mains": true}
+{"t": 1798674136.2, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 52.73, "game": 942.73}, "cores": {"others": 0.3, "screen": 0.27, "game": 9.45}, "heat": 0, "mains": true}
+{"t": 1798674136.761, "label": "storm.jump-end", "up": 840236.087}
+{"t": 1798674137.177, "label": "storm.drive", "up": 840236.465}
+{"t": 1798674137.36, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 52.78, "game": 948.91}, "cores": {"others": 0.47, "screen": 0.27, "game": 9.78}, "heat": 0, "mains": true}
+{"t": 1798674138.54, "s": 1.18, "gpu_ms": {"others": 0.0, "screen": 48.75, "game": 943.71}, "cores": {"others": 0.36, "screen": 0.25, "game": 10.09}, "heat": 0, "mains": true}
+{"t": 1798674139.69, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 53.7, "game": 948.68}, "cores": {"others": 0.3, "screen": 0.24, "game": 10.39}, "heat": 0, "mains": true}
+{"t": 1798674140.84, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 48.97, "game": 949.4}, "cores": {"others": 0.29, "screen": 0.26, "game": 9.9}, "heat": 0, "mains": true}
+{"t": 1798674141.98, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 52.66, "game": 948.95}, "cores": {"others": 0.33, "screen": 0.25, "game": 10.17}, "heat": 0, "mains": true}
+{"t": 1798674143.13, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 51.73, "game": 945.63}, "cores": {"others": 0.34, "screen": 0.24, "game": 10.01}, "heat": 0, "mains": true}
+{"t": 1798674144.29, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 51.82, "game": 951.36}, "cores": {"others": 0.26, "screen": 0.24, "game": 10.19}, "heat": 0, "mains": true}
+{"t": 1798674145.47, "s": 1.18, "gpu_ms": {"others": 0.0, "screen": 51.78, "game": 946.13}, "cores": {"others": 0.36, "screen": 0.25, "game": 10.3}, "heat": 0, "mains": true}
+{"t": 1798674146.64, "s": 1.17, "gpu_ms": {"others": 0.0, "screen": 53.34, "game": 946.28}, "cores": {"others": 0.35, "screen": 0.25, "game": 11.23}, "heat": 0, "mains": true}
+{"t": 1798674147.81, "s": 1.17, "gpu_ms": {"others": 0.0, "screen": 53.38, "game": 945.46}, "cores": {"others": 0.32, "screen": 0.24, "game": 11.1}, "heat": 0, "mains": true}
+{"t": 1798674148.97, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 59.97, "game": 940.57}, "cores": {"others": 0.31, "screen": 0.27, "game": 11.58}, "heat": 0, "mains": true}
+{"t": 1798674149.211, "label": "storm.drive-end", "up": 840248.506}
+{"t": 1798674149.315, "label": "walk-high.jump", "up": 840248.582}
+{"t": 1798674150.13, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 57.04, "game": 770.27}, "cores": {"others": 0.26, "screen": 0.29, "game": 8.13}, "heat": 0, "mains": true}
+{"t": 1798674151.31, "s": 1.18, "gpu_ms": {"others": 0.0, "screen": 55.32, "game": 895.22}, "cores": {"others": 0.34, "screen": 0.3, "game": 10.32}, "heat": 0, "mains": true}
+{"t": 1798674152.45, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 61.82, "game": 872.0}, "cores": {"others": 0.35, "screen": 0.28, "game": 9.88}, "heat": 0, "mains": true}
+{"t": 1798674153.61, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 58.51, "game": 942.37}, "cores": {"others": 0.3, "screen": 0.29, "game": 6.54}, "heat": 0, "mains": true}
+{"t": 1798674154.73, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 60.33, "game": 936.03}, "cores": {"others": 0.25, "screen": 0.28, "game": 6.4}, "heat": 0, "mains": true}
+{"t": 1798674155.86, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 62.68, "game": 938.63}, "cores": {"others": 0.27, "screen": 0.29, "game": 6.26}, "heat": 0, "mains": true}
+{"t": 1798674156.315, "label": "walk-high.jump-end", "up": 840255.614}
+{"t": 1798674156.646, "label": "walk-high.drive", "up": 840255.93}
+{"t": 1798674156.92, "s": 1.06, "gpu_ms": {"others": 0.0, "screen": 61.98, "game": 931.85}, "cores": {"others": 0.23, "screen": 0.31, "game": 6.08}, "heat": 0, "mains": true}
+{"t": 1798674158.04, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 65.04, "game": 932.56}, "cores": {"others": 0.3, "screen": 0.31, "game": 6.96}, "heat": 0, "mains": true}
+{"t": 1798674159.17, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 70.37, "game": 929.94}, "cores": {"others": 0.3, "screen": 0.3, "game": 6.81}, "heat": 0, "mains": true}
+{"t": 1798674160.3, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 65.49, "game": 934.51}, "cores": {"others": 0.32, "screen": 0.32, "game": 7.52}, "heat": 0, "mains": true}
+{"t": 1798674161.43, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 64.15, "game": 934.02}, "cores": {"others": 0.34, "screen": 0.32, "game": 7.32}, "heat": 0, "mains": true}
+{"t": 1798674162.55, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 64.24, "game": 933.71}, "cores": {"others": 0.26, "screen": 0.31, "game": 7.35}, "heat": 0, "mains": true}
+{"t": 1798674163.7, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 58.76, "game": 941.1}, "cores": {"others": 0.25, "screen": 0.29, "game": 7.47}, "heat": 0, "mains": true}
+{"t": 1798674164.656, "label": "walk-high.drive-end", "up": 840263.993}
+{"t": 1798674164.82, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 59.93, "game": 926.74}, "cores": {"others": 0.3, "screen": 0.29, "game": 6.76}, "heat": 0, "mains": true}
+{"t": 1798674164.948, "label": "walk-day.jump", "up": 840264.112}
+{"t": 1798674165.97, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 54.11, "game": 879.2}, "cores": {"others": 0.32, "screen": 0.3, "game": 8.91}, "heat": 0, "mains": true}
+{"t": 1798674167.11, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 55.38, "game": 925.18}, "cores": {"others": 0.39, "screen": 0.27, "game": 9.54}, "heat": 0, "mains": true}
+{"t": 1798674168.25, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 61.4, "game": 937.79}, "cores": {"others": 0.33, "screen": 0.3, "game": 7.41}, "heat": 0, "mains": true}
+{"t": 1798674169.39, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 60.64, "game": 940.1}, "cores": {"others": 0.29, "screen": 0.3, "game": 7.35}, "heat": 0, "mains": true}
+{"t": 1798674170.55, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 59.42, "game": 937.48}, "cores": {"others": 0.31, "screen": 0.29, "game": 7.21}, "heat": 0, "mains": true}
+{"t": 1798674171.427, "label": "walk-day.jump-end", "up": 840270.678}
+{"t": 1798674171.7, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 61.06, "game": 941.16}, "cores": {"others": 0.26, "screen": 0.31, "game": 7.11}, "heat": 0, "mains": true}
+{"t": 1798674171.824, "label": "walk-day.drive", "up": 840271.008}
+{"t": 1798674172.84, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 56.15, "game": 945.72}, "cores": {"others": 0.29, "screen": 0.3, "game": 7.45}, "heat": 0, "mains": true}
+{"t": 1798674173.98, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 61.61, "game": 935.39}, "cores": {"others": 0.26, "screen": 0.3, "game": 7.52}, "heat": 0, "mains": true}
+{"t": 1798674175.11, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 63.26, "game": 935.27}, "cores": {"others": 0.27, "screen": 0.28, "game": 7.61}, "heat": 0, "mains": true}
+{"t": 1798674176.23, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 66.26, "game": 932.29}, "cores": {"others": 0.34, "screen": 0.28, "game": 7.3}, "heat": 0, "mains": true}
+{"t": 1798674177.39, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 58.0, "game": 948.52}, "cores": {"others": 0.29, "screen": 0.29, "game": 7.9}, "heat": 0, "mains": true}
+{"t": 1798674178.53, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 58.92, "game": 938.53}, "cores": {"others": 0.38, "screen": 0.29, "game": 7.6}, "heat": 0, "mains": true}
+{"t": 1798674179.66, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 62.21, "game": 939.3}, "cores": {"others": 0.27, "screen": 0.29, "game": 7.48}, "heat": 0, "mains": true}
+{"t": 1798674179.782, "label": "walk-day.drive-end", "up": 840279.108}
+{"t": 1798674179.883, "label": "walk-night.jump", "up": 840279.206}
+{"t": 1798674180.82, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 59.51, "game": 698.14}, "cores": {"others": 0.28, "screen": 0.3, "game": 7.69}, "heat": 0, "mains": true}
+{"t": 1798674182.0, "s": 1.18, "gpu_ms": {"others": 0.0, "screen": 61.38, "game": 843.23}, "cores": {"others": 0.37, "screen": 0.33, "game": 11.24}, "heat": 0, "mains": true}
+{"t": 1798674183.18, "s": 1.18, "gpu_ms": {"others": 0.0, "screen": 50.25, "game": 827.13}, "cores": {"others": 0.36, "screen": 0.3, "game": 10.1}, "heat": 0, "mains": true}
+{"t": 1798674184.32, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 57.02, "game": 856.81}, "cores": {"others": 0.27, "screen": 0.31, "game": 8.43}, "heat": 0, "mains": true}
+{"t": 1798674185.298, "label": "walk-night.jump-end", "up": 840284.555}
+{"t": 1798674185.47, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 65.1, "game": 938.83}, "cores": {"others": 0.31, "screen": 0.32, "game": 7.25}, "heat": 0, "mains": true}
+{"t": 1798674185.598, "label": "walk-night.drive", "up": 840284.798}
+{"t": 1798674186.6, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 57.53, "game": 939.34}, "cores": {"others": 0.28, "screen": 0.29, "game": 8.34}, "heat": 0, "mains": true}
+{"t": 1798674187.73, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 54.08, "game": 936.26}, "cores": {"others": 0.28, "screen": 0.3, "game": 8.43}, "heat": 0, "mains": true}
+{"t": 1798674188.88, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 55.61, "game": 941.26}, "cores": {"others": 0.3, "screen": 0.28, "game": 8.34}, "heat": 0, "mains": true}
+{"t": 1798674190.02, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 55.36, "game": 944.75}, "cores": {"others": 0.26, "screen": 0.28, "game": 9.08}, "heat": 0, "mains": true}
+{"t": 1798674191.15, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 53.81, "game": 943.34}, "cores": {"others": 0.27, "screen": 0.28, "game": 8.4}, "heat": 0, "mains": true}
+{"t": 1798674192.3, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 53.26, "game": 950.41}, "cores": {"others": 0.33, "screen": 0.3, "game": 8.48}, "heat": 0, "mains": true}
+{"t": 1798674193.43, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 52.49, "game": 945.59}, "cores": {"others": 0.32, "screen": 0.27, "game": 9.1}, "heat": 0, "mains": true}
+{"t": 1798674193.563, "label": "walk-night.drive-end", "up": 840292.847}
+{"t": 1798674193.668, "label": "stand-easy.jump", "up": 840292.92}
+{"t": 1798674194.59, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 54.69, "game": 892.08}, "cores": {"others": 0.28, "screen": 0.3, "game": 8.49}, "heat": 0, "mains": true}
+{"t": 1798674195.73, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 59.98, "game": 905.26}, "cores": {"others": 0.33, "screen": 0.29, "game": 9.53}, "heat": 0, "mains": true}
+{"t": 1798674196.88, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 60.86, "game": 940.5}, "cores": {"others": 0.24, "screen": 0.3, "game": 7.26}, "heat": 0, "mains": true}
+{"t": 1798674198.02, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 60.76, "game": 932.77}, "cores": {"others": 0.39, "screen": 0.28, "game": 6.77}, "heat": 0, "mains": true}
+{"t": 1798674199.14, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 62.37, "game": 936.24}, "cores": {"others": 0.29, "screen": 0.29, "game": 6.8}, "heat": 0, "mains": true}
+{"t": 1798674199.893, "label": "stand-easy.jump-end", "up": 840299.184}
+{"t": 1798674200.209, "label": "stand-easy.drive", "up": 840299.489}
+{"t": 1798674200.27, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 69.05, "game": 934.72}, "cores": {"others": 0.24, "screen": 0.29, "game": 6.84}, "heat": 0, "mains": true}
+{"t": 1798674201.37, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 61.22, "game": 929.09}, "cores": {"others": 0.31, "screen": 0.28, "game": 7.02}, "heat": 0, "mains": true}
+{"t": 1798674202.51, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 60.94, "game": 940.92}, "cores": {"others": 0.25, "screen": 0.28, "game": 7.2}, "heat": 0, "mains": true}
+{"t": 1798674203.63, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 60.25, "game": 930.35}, "cores": {"others": 0.31, "screen": 0.28, "game": 6.74}, "heat": 0, "mains": true}
+{"t": 1798674204.78, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 64.28, "game": 934.97}, "cores": {"others": 0.27, "screen": 0.31, "game": 6.84}, "heat": 0, "mains": true}
+{"t": 1798674205.91, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 65.87, "game": 937.32}, "cores": {"others": 0.32, "screen": 0.3, "game": 6.81}, "heat": 0, "mains": true}
+{"t": 1798674207.03, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 64.25, "game": 935.41}, "cores": {"others": 1.37, "screen": 0.3, "game": 7.02}, "heat": 0, "mains": true}
+{"t": 1798674208.14, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 63.35, "game": 931.57}, "cores": {"others": 0.32, "screen": 0.31, "game": 6.9}, "heat": 0, "mains": true}
+{"t": 1798674208.262, "label": "stand-easy.drive-end", "up": 840307.518}
+{"t": 1798674208.262, "label": "stand-night.jump", "up": 840307.565}
+{"t": 1798674209.31, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 55.19, "game": 836.67}, "cores": {"others": 0.32, "screen": 0.29, "game": 9.07}, "heat": 0, "mains": true}
+{"t": 1798674210.46, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 54.12, "game": 933.8}, "cores": {"others": 0.34, "screen": 0.3, "game": 9.19}, "heat": 0, "mains": true}
+{"t": 1798674211.59, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 58.79, "game": 940.95}, "cores": {"others": 0.32, "screen": 0.32, "game": 7.75}, "heat": 0, "mains": true}
+{"t": 1798674212.72, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 57.83, "game": 941.11}, "cores": {"others": 0.32, "screen": 0.31, "game": 7.39}, "heat": 0, "mains": true}
+{"t": 1798674213.86, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 57.35, "game": 943.13}, "cores": {"others": 0.26, "screen": 0.32, "game": 7.52}, "heat": 0, "mains": true}
+{"t": 1798674214.512, "label": "stand-night.jump-end", "up": 840313.746}
+{"t": 1798674214.834, "label": "stand-night.drive", "up": 840314.068}
+{"t": 1798674215.0, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 56.78, "game": 939.93}, "cores": {"others": 0.23, "screen": 0.31, "game": 7.54}, "heat": 0, "mains": true}
+{"t": 1798674216.17, "s": 1.17, "gpu_ms": {"others": 0.0, "screen": 57.72, "game": 940.17}, "cores": {"others": 0.29, "screen": 0.3, "game": 7.35}, "heat": 0, "mains": true}
+{"t": 1798674217.33, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 56.28, "game": 946.91}, "cores": {"others": 0.28, "screen": 0.3, "game": 7.9}, "heat": 0, "mains": true}
+{"t": 1798674218.45, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 64.27, "game": 932.81}, "cores": {"others": 0.32, "screen": 0.3, "game": 7.54}, "heat": 0, "mains": true}
+{"t": 1798674219.6, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 58.79, "game": 942.6}, "cores": {"others": 0.27, "screen": 0.28, "game": 7.53}, "heat": 0, "mains": true}
+{"t": 1798674220.72, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 55.12, "game": 943.65}, "cores": {"others": 0.3, "screen": 0.29, "game": 7.63}, "heat": 0, "mains": true}
+{"t": 1798674221.84, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 60.36, "game": 937.38}, "cores": {"others": 0.26, "screen": 0.3, "game": 7.36}, "heat": 0, "mains": true}
+{"t": 1798674222.818, "label": "stand-night.drive-end", "up": 840322.145}
+{"t": 1798674222.92, "label": "stand-dusk.jump", "up": 840322.235}
+{"t": 1798674222.97, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 62.31, "game": 936.42}, "cores": {"others": 0.29, "screen": 0.3, "game": 7.16}, "heat": 0, "mains": true}
+{"t": 1798674224.1, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 57.25, "game": 818.1}, "cores": {"others": 0.28, "screen": 0.31, "game": 7.97}, "heat": 0, "mains": true}
+{"t": 1798674225.24, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 64.86, "game": 939.92}, "cores": {"others": 0.32, "screen": 0.27, "game": 8.75}, "heat": 0, "mains": true}
+{"t": 1798674226.38, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 74.76, "game": 926.49}, "cores": {"others": 0.28, "screen": 0.26, "game": 5.7}, "heat": 0, "mains": true}
+{"t": 1798674227.5, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 75.26, "game": 924.63}, "cores": {"others": 0.31, "screen": 0.28, "game": 5.61}, "heat": 0, "mains": true}
+{"t": 1798674228.63, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 70.77, "game": 923.31}, "cores": {"others": 0.36, "screen": 0.28, "game": 5.58}, "heat": 0, "mains": true}
+{"t": 1798674229.62, "label": "stand-dusk.jump-end", "up": 840328.946}
+{"t": 1798674229.77, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 74.61, "game": 930.34}, "cores": {"others": 0.21, "screen": 0.26, "game": 5.57}, "heat": 0, "mains": true}
+{"t": 1798674230.005, "label": "stand-dusk.drive", "up": 840329.275}
+{"t": 1798674230.91, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 71.65, "game": 926.61}, "cores": {"others": 0.31, "screen": 0.26, "game": 5.76}, "heat": 0, "mains": true}
+{"t": 1798674232.04, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 70.49, "game": 925.8}, "cores": {"others": 0.3, "screen": 0.27, "game": 5.71}, "heat": 0, "mains": true}
+{"t": 1798674233.17, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 69.45, "game": 933.99}, "cores": {"others": 0.24, "screen": 0.26, "game": 5.84}, "heat": 0, "mains": true}
+{"t": 1798674234.29, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 70.73, "game": 923.85}, "cores": {"others": 0.34, "screen": 0.28, "game": 6.01}, "heat": 0, "mains": true}
+{"t": 1798674235.42, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 71.55, "game": 928.88}, "cores": {"others": 0.22, "screen": 0.27, "game": 5.91}, "heat": 0, "mains": true}
+{"t": 1798674236.56, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 64.88, "game": 938.74}, "cores": {"others": 0.25, "screen": 0.25, "game": 5.9}, "heat": 0, "mains": true}
+{"t": 1798674237.7, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 68.03, "game": 929.22}, "cores": {"others": 0.3, "screen": 0.26, "game": 5.9}, "heat": 0, "mains": true}
+{"t": 1798674238.146, "label": "stand-dusk.drive-end", "up": 840337.417}
+{"t": 1798674238.146, "label": "done", "up": 840337.447}
+{"t": 1798674238.84, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 71.86, "game": 929.91}, "cores": {"others": 0.26, "screen": 0.28, "game": 5.83}, "heat": 0, "mains": true}
+{"t": 1798674239.98, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 68.89, "game": 928.87}, "cores": {"others": 0.29, "screen": 0.27, "game": 5.98}, "heat": 0, "mains": true}
+{"t": 1798674241.11, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 67.2, "game": 937.17}, "cores": {"others": 0.25, "screen": 0.27, "game": 5.91}, "heat": 0, "mains": true}
+{"t": 1798674242.26, "s": 1.15, "gpu_ms": {"others": 0.0, "screen": 67.86, "game": 927.13}, "cores": {"others": 0.27, "screen": 0.28, "game": 5.89}, "heat": 0, "mains": true}
+{"t": 1798674243.37, "s": 1.11, "gpu_ms": {"others": 0.0, "screen": 70.16, "game": 935.28}, "cores": {"others": 0.32, "screen": 0.3, "game": 5.9}, "heat": 0, "mains": true}
+{"t": 1798674244.51, "s": 1.14, "gpu_ms": {"others": 0.0, "screen": 74.69, "game": 923.75}, "cores": {"others": 0.29, "screen": 0.33, "game": 5.87}, "heat": 0, "mains": true}
+{"t": 1798674245.66, "s": 1.16, "gpu_ms": {"others": 0.0, "screen": 66.35, "game": 930.64}, "cores": {"others": 0.29, "screen": 0.29, "game": 5.83}, "heat": 0, "mains": true}
+{"t": 1798674246.78, "s": 1.12, "gpu_ms": {"others": 0.0, "screen": 106.03}, "cores": {"others": 0.42, "screen": 0.29}, "heat": 0, "mains": true}
+{"t": 1798674247.92, "s": 1.13, "gpu_ms": {"others": 0.0, "screen": 79.38}, "cores": {"others": 0.38, "screen": 0.16}, "heat": 0, "mains": true}

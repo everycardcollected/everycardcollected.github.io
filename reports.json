@@ -1,0 +1,56 @@
+[
+  {
+    "name": "v74",
+    "version": "74",
+    "commit": "099c66e04d6eff0717f38cbfc670262a4b78ee23",
+    "date": "2026-12-30",
+    "route": 2,
+    "hero": "v74/cover.jpg",
+    "headline": "xnative 74 is 6% faster in typical play",
+    "link": "v74/index.html",
+    "games": [
+      {
+        "name": "xnative, version 74 (early build)",
+        "short": "xnative 74",
+        "version": "74",
+        "commit": "099c66e04d6eff0717f38cbfc670262a4b78ee23",
+        "typical": {
+          "fps": 35.37,
+          "range": [
+            35.05,
+            35.65
+          ]
+        },
+        "worst": {
+          "fps": 30.0,
+          "range": [
+            29.76,
+            30.3
+          ]
+        }
+      },
+      {
+        "name": "WinMac 0.1.21",
+        "short": "WinMac 0.1.21",
+        "version": "v0.1.21 (11385125)",
+        "commit": "1138512584afaee723aebf41abd0625eafa5181f",
+        "typical": {
+          "fps": 33.48,
+          "range": [
+            33.19,
+            33.75
+          ]
+        },
+        "worst": {
+          "fps": 28.52,
+          "range": [
+            27.55,
+            29.49
+          ]
+        }
+      }
+    ],
+    "video": null,
+    "trial": true
+  }
+]
