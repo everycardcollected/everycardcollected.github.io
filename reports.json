@@ -6,7 +6,7 @@
     "date": "2026-12-30",
     "route": 2,
     "hero": "v74/cover.jpg",
-    "headline": "xnative 74 is 6% faster in typical play",
+    "headline": "xnative 74 is 5% faster in the hard places",
     "link": "v74/index.html",
     "games": [
       {
@@ -53,6 +53,7 @@
     "video": "ZU7ZKjSlwtY",
     "unlisted": true,
     "label": "First test report · work in progress",
-    "note": "Measured on one Mac (MacBook Pro, M5 Pro, 48 GB). Both games ran the same two-minute route from the same save, with settings as close as they get, two timed laps each. The film shows separate laps. With frame generation off, the two are too close to call: xnative 35.8 FPS and WinMac 36.5 in typical play. More places and newer versions are on the way."
+    "note": "Measured on one Mac (MacBook Pro, M5 Pro, 48 GB). Both games ran the same two-minute route from the same save, with settings as close as they get, two timed laps each. The film shows separate laps. With frame generation off, the two are too close to call: xnative 35.8 FPS and WinMac 36.5 in typical play. More places and newer versions are on the way.",
+    "state": "on"
   }
 ]
